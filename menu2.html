@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7글담/나의 글</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+        ul{
+            list-style: none;
+        }
+         .title{
+            text-align: center;
+            color: #9E9E9E;
+            font-size: 27.5px;
+            font-weight: bold;
+        }
+
+        .menu{
+            text-align: center;
+        }
+        .menu a{
+            padding: 8px;
+            color: #9E9E9E;
+        }
+        .menu a:link{
+            text-decoration: none;
+            color: #9E9E9E;
+        }
+        .menu a:visited{
+            color: #9E9E9E;
+            text-decoration: none;
+        }
+        .menu a:hover{
+            text-decoration: none;
+            font-weight: bold;
+            color: #9E9E9E;
+            text-decoration: underline;
+        }
+        .menu a:active{
+            text-decoration: none;
+            color: #9E9E9E;
+        }
+        .menu li{
+            display: inline;
+        }
+
+        .footer{
+            padding: 20px 0 0 15px;
+            color: #787878;
+            font-size: 23.5px;
+            margin: 10px;
+        }
+
+        @media only screen and (max-width:620px){
+            /*모바일용*/
+            .menu, .main, .right{
+                width: 100%;
+            }
+        }
+        h1{
+            padding: 15px; 
+            text-align: center; 
+            text-decoration: underline;
+            font-weight: 500;
+            font-size: 31.5px; 
+            margin: 20px;
+            color:#595042;}
+            
+        #top_menu {
+            position: absolute;
+            top: 10px;
+            right: 35px;
+            margin-top: 30px;
+        }
+        #top_menu li{
+            display: inline;
+            color:#9E9E9E;
+        }
+        #logo {
+            position: absolute;
+            top: 10px;
+            left: 35px;
+            margin-top: 30px;
+        }
+
+        .line{
+            margin-top: 25px;
+            border-top: solid 3px black;
+            width: 95%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .img{
+        margin-left: 50px;
+        margin-top: 15px;
+        width: 30%;
+        float: left;
+        }
+
+        .smallImg{
+        margin-top: 15px;
+        margin-right: 15px;
+        float: left;
+        }
+
+        .last{
+            margin-left: 30px;
+            font-size: 19.5px;
+            color: #C2C2C2;
+        }
+
+        h2{
+            font-size: 27.5px;
+            margin:15px;
+            margin-top: 40px;
+        }
+        p{
+            font-size: 23.5px;
+            font-family: "맑은 고딕";
+            margin: 20px;
+            line-height: 45px;
+        }
+        .text{
+            float: left;
+            width: 60%;
+            color:#9E9E9E
+        }
+        .clear{
+            clear:both;
+        }
+
+    </style>
+
+</head>
+<body bgcolor="#F6F6F6">
+    
+    <div>
+        <h1>7년의 글쓴이 생활을 담다.</h1>
+    </div>
+
+    <ul id="top_menu">
+        <li> 마이페이지 /</li>
+        <li> 로그아웃 </li>
+        </ul>
+
+
+    <a href=index.html><img id="logo" src="img/logoImg.png"></a>
+
+    <div style="overflow: auto;">
+        <div>
+            <p class="title">나의 글</p>
+        </div>
+
+        <div class="line"></div>
+    
+    
+    <img class="img" src="img/school.jpeg">
+
+    <div class="text">
+    <h2>나의 첫 글.</h2>
+    <p><strong>나의 첫 글</strong>은, <u>초등학교</u> 5학년 때 썼던 글이다.
+            사실 글을 시작하게 된 계기도 별 거 없었다. 그저 그때 소설을 쓰는 친구가 있었고,
+            그게 내 흥미를 끌었을 뿐이다. 그림으로만 표현하던 그 단편적인 이야기들을,
+            긴 글을 통해 풀어나갈 수 있다는 게 매력적으로 와닿았다.</p>
+    </div>
+
+    <div class="clear"></div>
+
+    <div class="line"></div>
+
+    <div class="text" style="margin-left:20px;">
+    <h2>첫 작품의 완결</h2>
+    <p>그때 썼던 첫 글은 <strong>소설</strong>이었다. 학생 신분이었기에 학교에 있는 시간이 길었는데,
+            학교에서는 휴대폰을 사용할 수 없었다. 그래서 나는 늘 노트 한 권을 들고 다니며,
+            수기로 소설을 썼다. 그때는 그게 불편하다고도 생각하지 못했다. 마음에 들지 않으면
+            한 장을 통째로 뜯어버리면 그만이었다. 늘 그 노트를 들고 다니며, 친구들에게 보여주곤 했다.
+            주변 친구들의 좋은 반응 덕분이었을까, 나는 한껏 얇아져버린 그 노트를 끝까지 적는 데 성공했다.
+            그리고 그 무렵쯤 소설을 완성할 수 있었다.</p>
+    </div>
+
+    <img class="img" src="img/note.jpeg">
+
+    <div class="clear"></div>
+
+    <div class="line"></div>
+
+    </div>
+
+    <div class="footer">
+        <p class="last">
+        글 종류 추가 및 오류 신고는 고객센터 이용<br>
+        마지막 수정일: 2026-05-12</p>
+    </div>
+</body>
+</html>

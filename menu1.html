@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7글담/글의 종류</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+        ul{
+            list-style: none;
+        }
+        .title{
+            text-align: center;
+            color: #9E9E9E;
+            font-size: 27.5px;
+            font-weight: bold;
+        }
+
+
+        .footer{
+            padding: 20px 0 0 15px;
+            color: #787878;
+            font-size: 23.5px;
+            margin: 10px;
+        }
+        h1{
+            padding: 15px; 
+            text-align: center; 
+            text-decoration: underline;
+            font-weight: 500;
+            font-size: 31.5px; 
+            margin: 20px;
+            color:#595042;}
+
+             @media only screen and (max-width:620px){
+
+    #logo,
+    #top_menu{
+        position: static;
+        text-align: center;
+        margin: 10px 0;
+    }
+
+    #logo{
+        display: block;
+        margin: 0 auto;
+    }
+
+    h1{
+        font-size: 24px;
+    }
+
+    h2{
+        font-size: 20px;
+        margin-top: 15px;
+    }
+
+    p{
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    .bigList{
+        font-size: 18px;
+    }
+
+    table,
+    tr,
+    td{
+        display: block;
+        width: 100%;
+    }
+
+    .img{
+        width: 90%;
+        max-width: 300px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .text{
+        width: 100%;
+        float: none;
+    }
+}
+            
+        #top_menu {
+            position: absolute;
+            top: 10px;
+            right: 35px;
+            margin-top: 30px;
+        }
+        #top_menu li{
+            display: inline;
+            color:#9E9E9E;
+        }
+        #logo {
+            position: absolute;
+            top: 10px;
+            left: 35px;
+            margin-top: 30px;
+        }
+
+        .line{
+            margin-top: 25px;
+            border-top: solid 3px black;
+            width: 95%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .smallImg{
+        margin-top: 15px;
+        margin-right: 15px;
+        float: left;
+        }
+
+        .bigList{
+            font-size: 23.5px;
+        }
+
+        .last{
+            margin-left: 30px;
+            font-size: 19.5px;
+            color: #C2C2C2;
+        }
+
+        h2{
+            font-size: 27.5px;
+            margin:15px;
+            margin-top: 40px;
+        }
+        p{
+            font-size: 23.5px;
+            font-family: "맑은 고딕";
+            margin: 20px;
+            line-height: 45px;
+        }
+        .text{
+            float: left;
+            width: 60%;
+            color:#9E9E9E
+        }
+        .clear{
+            clear:both;
+        }
+        table, td, th, tr{
+            padding: 5px 5px 5px 5px;
+            margin: 5px 5px 5px 5px;
+            border-collapse: collapse;}
+        
+
+    </style>
+
+</head>
+<body bgcolor="#F6F6F6">
+    
+    <div>
+        <h1>7년의 글쓴이 생활을 담다.</h1>
+    </div>
+
+    <ul id="top_menu">
+        <li> 마이페이지 /</li>
+        <li> 로그아웃 </li>
+        </ul>
+
+    <a href=index.html><img id="logo" src="img/logoImg.png"></a>
+
+    <div style="overflow: auto;">
+        <div>
+            <p class="title">글의 종류</p>
+        </div>
+
+        <div class="line"></div>
+    
+
+    <div class="text">
+
+    <table>
+        <tr>
+            <td><img class="img" src="img/m1Img1.png"></td>
+            <td><h2>1. 정보를 전하는 글</h2>
+                <p>목적이 정보전달인 글들</p>
+            <ul class="bigList">
+                <li>- 논문</li>
+                <li>- 교과서</li>
+                <li>- AI 프롬프트</li>
+            </ul>
+        </td>
+        </tr>
+        <tr>
+            <td><img class="img" src="img/m1Img2.png"></td>
+            <td><h2>2. 마음을 전달하는 글</h2>
+                <p>목적이 마음전달인 글들</p>
+            <ul class="bigList">
+                <li>- 수필</li>
+                <li>- 문학책</li>
+                <li>- 일기</li>
+                <li>- 편지</li>
+            </ul>
+        </td>
+        </tr>
+        <tr>
+            <td><img class="img" src="img/m1Img3.png"></td>
+            <td><h2>3. 일상에서 쓰이는 글들</h2>
+                <p>일상에서 쓰이는 글들</p>
+            <ul class="bigList">
+                <li>- 카톡</li>
+                <li>- 트위터</li>
+            </ul>
+        </td>
+        </tr>
+    </table>
+
+    <div class="clear"></div>
+
+    <div class="line"></div>
+
+    <div class="footer">
+        <p class="last">
+        글 종류 추가 및 오류 신고는 고객센터 이용<br>
+        마지막 수정일: 2026-05-12</p>
+    </div>
+
+</body>
+</html>
